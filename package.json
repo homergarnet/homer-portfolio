@@ -5,12 +5,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "qa": "vite --mode qa",
     "prod": "vite --mode prod",
-    "build": "tsc -b && vite build",
-    "build:qa": "tsc -b && vite build --mode qa",
-    "build:prod": "tsc -b && vite build --mode prod",
+    "build": "node init && tsc -b && vite build",
+    "build:qa": "node init && tsc -b && vite build --mode qa",
+    "build:prod": "node init && tsc -b && vite build --mode prod",
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
@@ -18,7 +18,9 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.6",
+    "dotenv": "^8.2.0",
     "emailjs-com": "^3.2.0",
+    "node-fetch": "^3.3.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "tailwindcss": "^4.1.6"
